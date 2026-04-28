@@ -1,0 +1,5 @@
+certs/server.key
+certs/server.crt
+grafana-data/
+prometheus-data/
+*.backup
